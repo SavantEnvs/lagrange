@@ -1,0 +1,9 @@
+project: savantenvs/lagrange
+target: fuzz_gopher
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_gopher/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_gopher
+    libfuzzer: true
+    timeout: 10

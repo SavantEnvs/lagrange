@@ -1,0 +1,45 @@
+abs: gemini://example.org/dir/other/a b.gmi?x=1#f
+puny: gemini://example.org/dir/other/a b.gmi?x=1#f
+canon: gemini://example.org/dir/other/a%20b.gmi?x=1#f
+abs: gemini://Käse.example/Path/
+puny: gemini://xn--Kse-qla.example/Path/
+canon: gemini://xn--Kse-qla.example/Path/
+abs: gopher://host.example:70/0/file.txt
+puny: gopher://host.example:70/0/file.txt
+canon: gopher://host.example:70/0/file.txt
+abs: gemini://EXAMPLE.org/b
+puny: gemini://EXAMPLE.org/b
+canon: gemini://EXAMPLE.org/b
+gopher meta: text/gophermenu
+---
+Welcome
+=> gopher://example.org:70/1/sub Sub menu
+=> gopher://example.org:70/0/readme.txt Readme
+=> https://example.com/ Web
+---
+gopher meta: text/plain
+---
+Plain text line
+---
+atom:
+---
+20 text/gemini
+# Example Feed
+
+## Things
+
+This Atom XML document has been automatically translated to a Gemini feed to allow subscribing to it.
+
+=> gemini://example.org/1.gmi 2024-03-05 - First post
+=> gemini://example.org/2.gmi 2024-04-01 - Second
+---
+unwrap:
+---
+20 text/plain
+This is a hard
+wrapped paragraph of
+text.
+
+Second paragraph
+here.
+---

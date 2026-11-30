@@ -1,0 +1,9 @@
+project: savantenvs/lagrange
+target: fuzz_hyphenator
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_hyphenator/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_hyphenator
+    libfuzzer: true
+    timeout: 10

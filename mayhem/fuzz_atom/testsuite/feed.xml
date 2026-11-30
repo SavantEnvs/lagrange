@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Example &amp; Feed</title><subtitle>Things</subtitle><entry><title>First post</title><link href="gemini://example.org/1.gmi"/><updated>2024-03-05T10:00:00Z</updated><summary>s</summary></entry><entry><title><![CDATA[Second]]></title><link rel="alternate" href="/2.gmi"/><published>2024-04-01T08:30:00+02:00</published></entry></feed>

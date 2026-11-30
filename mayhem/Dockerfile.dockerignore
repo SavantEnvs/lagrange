@@ -1,0 +1,4 @@
+build-fuzz/
+build-test/
+build-tui/
+ctrf-report.json

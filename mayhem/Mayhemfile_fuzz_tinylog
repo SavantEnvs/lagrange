@@ -1,0 +1,9 @@
+project: savantenvs/lagrange
+target: fuzz_tinylog
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_tinylog/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tinylog
+    libfuzzer: true
+    timeout: 10

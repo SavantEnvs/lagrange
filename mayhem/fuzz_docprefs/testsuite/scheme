@@ -1,0 +1,7 @@
+[gopher]
+monospaceDocument = true
+lineWidth = 72
+
+[gemini]
+tabWidth = 4
+bodyFont = "sans"

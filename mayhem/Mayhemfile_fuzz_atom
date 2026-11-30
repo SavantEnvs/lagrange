@@ -1,0 +1,9 @@
+project: savantenvs/lagrange
+target: fuzz_atom
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_atom/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_atom
+    libfuzzer: true
+    timeout: 10
